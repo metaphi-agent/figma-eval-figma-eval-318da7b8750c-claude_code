@@ -1,0 +1,14 @@
+{
+  "figma_file_key": "p0TUYoS6pIM3cWKCCSnhpl",
+  "updated_at": "2026-02-16T08:21:14.361314+00:00",
+  "completed_steps": [
+    "Step 1: Extract from Figma",
+    "Step 2: Export Ground Truth",
+    "Step 3: Visual Analysis",
+    "Step 4: Component & Interaction Audit",
+    "Step 5: Scaffold Project",
+    "Step 6: Generate Components"
+  ],
+  "preview_url": "https://ta-01khjrjdft6gm7bandj65k532w-5173.wo-9y0x2892lh9bmmwll0jfe3ysb.w.modal.host",
+  "deployed_url": "https://storage.googleapis.com/metaphi-agent/figma-claude_code-agent/figma-eval-318da7b8750c/index.html"
+}

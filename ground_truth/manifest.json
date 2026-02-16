@@ -1,0 +1,76 @@
+{
+  "figma_file_key": "p0TUYoS6pIM3cWKCCSnhpl",
+  "total_frames": 10,
+  "frames": [
+    {
+      "name": "Home Car Rent (Desktop)",
+      "node_id": "44:14919",
+      "gt_image": "44-14919.png",
+      "target_route": "/",
+      "viewport": "desktop"
+    },
+    {
+      "name": "Category Car Rent (Desktop)",
+      "node_id": "44:15417",
+      "gt_image": "44-15417.png",
+      "target_route": "/category",
+      "viewport": "desktop"
+    },
+    {
+      "name": "Detail Car Rent (Desktop)",
+      "node_id": "44:15823",
+      "gt_image": "44-15823.png",
+      "target_route": "/detail",
+      "viewport": "desktop"
+    },
+    {
+      "name": "Payment Car Rent (Desktop)",
+      "node_id": "44:16236",
+      "gt_image": "44-16236.png",
+      "target_route": "/payment",
+      "viewport": "desktop"
+    },
+    {
+      "name": "Dashboard Admin Car Rent (Desktop)",
+      "node_id": "44:16499",
+      "gt_image": "44-16499.png",
+      "target_route": "/admin",
+      "viewport": "desktop"
+    },
+    {
+      "name": "Home Car Rent (Mobile)",
+      "node_id": "44:16780",
+      "gt_image": "44-16780.png",
+      "target_route": "/",
+      "viewport": "mobile"
+    },
+    {
+      "name": "Category Car Rent (Mobile)",
+      "node_id": "44:17088",
+      "gt_image": "44-17088.png",
+      "target_route": "/category",
+      "viewport": "mobile"
+    },
+    {
+      "name": "Detail Car Rent (Mobile)",
+      "node_id": "44:17373",
+      "gt_image": "44-17373.png",
+      "target_route": "/detail",
+      "viewport": "mobile"
+    },
+    {
+      "name": "Payment Car Rent (Mobile)",
+      "node_id": "44:17662",
+      "gt_image": "44-17662.png",
+      "target_route": "/payment",
+      "viewport": "mobile"
+    },
+    {
+      "name": "Admin Car Rent (Mobile)",
+      "node_id": "44:17920",
+      "gt_image": "44-17920.png",
+      "target_route": "/admin",
+      "viewport": "mobile"
+    }
+  ]
+}
